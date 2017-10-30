@@ -21,6 +21,12 @@
 
 ### Scene0
 
+同じ動きにしました。
+
+* Animator Controller : `Assets/Animators/SP_Scene0.controller`
+* Script： : `Assets/Scripts/SP_Scene0.cs`
+
+### Scene2
 
 
 ---
