@@ -6,6 +6,25 @@
 
 ---
 
+### Script（インクとの連動）
+
+1. PeopleにScriptを設定
+2. 1に、Assetsで設定されているParameter設定するメソッドを作成
+3. `Scene3Director.cs`内のスクリーンシュート部分で、hit時に2を発火
+
+* [Assetsで設定されているParameter](https://drive.google.com/file/d/0B9m59ut-K_FzSEx0dHliYl9wV2c/view?usp=sharing)
+* [動き・動画キャプチャ](https://drive.google.com/file/d/0B9m59ut-K_FzTTJhWDR5d1pJSEE/view?usp=sharing)・Scene3のみ動かしているので途中止まります。
+
+---
+
+## 各シーンごとの設定
+
+### Scene0
+
+
+
+---
+
 ### Animator Controller設定手順
 
 1. タブ表示（[1animator-01.png](https://drive.google.com/file/d/0B9m59ut-K_FzNTdPWTV4VDgtS0k/view?usp=sharing)）
