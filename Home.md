@@ -1,4 +1,4 @@
-## For Animator
+## Animator Controllerの作成
 
 1. `/Assets/_Libs/SimplePeople/Animations/SimpleCharacter_5.0.controller`を`Assets/Animators/`複製後、rename
 2. 1を各SceneのPeopleに設定
