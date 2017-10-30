@@ -9,7 +9,9 @@
 
 ## 各シーンごとの設定
 
-### Scene0(#5 Scene00用Animation追加 7274e50)
+### Scene0
+
+[#5](https://github.com/wonder-shooter/display/issues/5) Scene00用Animation追加 [7274e50](https://github.com/wonder-shooter/display/commit/7274e500dc058258d517bf3959a5332cfe184086)
 
 同じ動きにしました。
 
@@ -18,7 +20,9 @@
 
 ---
 
-### Scene2(#6 Scene2用Animation c53279d)
+### Scene2
+
+[#6](https://github.com/wonder-shooter/display/issues/6)  Scene2用Animation [c53279d](https://github.com/wonder-shooter/display/commit/c53279d002ad4998ae9312769ebaf11ed287f127)
 
 サンプルトリガー：スペースキーを押すで動くようにしています。
 
@@ -36,7 +40,9 @@
 
 ---
 
-### Scene3（#7 Scene03用アニメーション 023f4d8）
+### Scene3
+
+[#7](https://github.com/wonder-shooter/display/issues/7)  Scene03用アニメーション [023f4d8](https://github.com/wonder-shooter/display/commit/023f4d8e5ad0b2d96d23d9938e62330efc66e1d1)
 
 * Animator Controller : `Assets/Animators/SP_Scene3.controller`
 
