@@ -28,6 +28,15 @@
 
 ### Scene2
 
+サンプルトリガー：スペースキーを押すで動くようにしています。
+
+* Animator Controller : `Assets/Animators/SP_Scene2.controller`
+* Parameter ： `Head_int` 1 → 拡大＋上を向く
+* Script： : `Assets/Scripts/People/SpScene2.cs`
+
+### Scene3
+
+
 
 ---
 
