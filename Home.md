@@ -9,7 +9,7 @@
 
 ## 各シーンごとの設定
 
-### Scene0
+### Scene0(#5 Scene00用Animation追加 7274e50)
 
 同じ動きにしました。
 
@@ -18,7 +18,7 @@
 
 ---
 
-### Scene2
+### Scene2(#6 Scene2用Animation c53279d)
 
 サンプルトリガー：スペースキーを押すで動くようにしています。
 
@@ -36,7 +36,7 @@
 
 ---
 
-### Scene3
+### Scene3（#7 Scene03用アニメーション 023f4d8）
 
 * Animator Controller : `Assets/Animators/SP_Scene3.controller`
 
