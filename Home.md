@@ -52,6 +52,8 @@
 動きはサンプルなので、他にも作成可能です。
 3体People追加しました。
 
+踊る（１）とジャンプ（2)は Parametor : `Movement_int`を使用しています。
+
 * Script　歩く：通常なし
 * Script　歩く2：`/Assets/Scripts/People/SpScene3_walk2.cs`
 * Script　走る1：`/Assets/Scripts/People/SpScene3_run1.cs`
